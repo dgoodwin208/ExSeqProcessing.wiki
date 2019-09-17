@@ -1,0 +1,1 @@
+Example loadParameters.m perhaps expanding comments. Will note what each parameter does, when to change them for out of memory etc.
