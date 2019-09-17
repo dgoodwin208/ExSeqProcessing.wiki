@@ -1,0 +1,1 @@
+Very terse page showing a simple example. Just show setting directories, file base name, input type and then running the pipeline. 
