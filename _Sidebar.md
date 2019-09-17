@@ -1,6 +1,5 @@
 
 ### [Home](https://github.com/dgoodwin208/ExSeqProcessing/wiki)
-Page for describing in general terms what the pipeline does, features, links to literature etc.
 ## Documentation
 ### [Quick Start](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Quick-Start)
 ### [System Requirements](https://github.com/dgoodwin208/ExSeqProcessing/wiki/System-Requirements)
