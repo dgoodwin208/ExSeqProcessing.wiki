@@ -1,0 +1,1 @@
+Could estimate requirements based off of input data size perhaps + linux, bash, Matlab, python
