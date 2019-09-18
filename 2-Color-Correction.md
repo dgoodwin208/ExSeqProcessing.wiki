@@ -1,1 +1,5 @@
-Pages for each stage describing input / output and what the stage does and why.
+The color correction stage downsamples and color corrects the input images. In the input directory, the downsampled files will be created with "-downsample" added between the file based name and the round number string. 
+
+The downsampled files are then further used in color correction. In the color correction folder, each round will have the shifted images created with names determined by the params.SHIFT_CHAN_STRS parameter in loadParamters.m . The first channel will be a symlink directing to the file with the same name in the input folder. Additionally a colorcals.mat file will be created for each round which contains a chan_offsets 4x3 matrix with the shifts for the round.
+
+ 
