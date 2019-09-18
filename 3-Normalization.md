@@ -1,1 +1,1 @@
-Pages for each stage describing input / output and what the stage does and why.
+The normalization stage will create symlinks with the same name to all image files created in the previous colour correction stage. For each round a _summedNorm image will be created which is the quantile normalization applied to the input channels. It is important to note that the normalization supports only exactly 4 color channels. 
