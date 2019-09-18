@@ -1,1 +1,1 @@
-Pages for each stage describing input / output and what the stage does and why.
+This stage performs affine registration on the normalized input. For each round a summedNorm directory is created containing a mat file containing a list of keypoints which are used to warp the rounds to the reference round (chosen in loadParameters.m). For the reference round symlinks are created for each color channel (appending _affine to the file name) to the files produced by the normalization step. For the other rounds new images are created which are registered to the reference round.
