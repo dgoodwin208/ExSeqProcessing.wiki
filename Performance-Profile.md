@@ -8,9 +8,11 @@ One issue that can arise when running the pipeline on a remote server is Jupyter
 ```
 jupyter notebook --no-browser --port=8887
 ``` 
-The server will start in that terminal window without opening a browser and giving a link like ```
+The server will start in that terminal window without opening a browser and giving a link like : 
+```
 http://localhost:8887/?token=4a8c84dbb27d5ba54c9f1c126a20f8d9a6fc69e31ba4461a
-```. Then on the local machine open up a terminal and run:
+```
+Then on the local machine open up a terminal and run:
 ```
 ssh -N -L localhost:8887:localhost:8887 user@remoteMachine
 ``` 
