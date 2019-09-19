@@ -1,11 +1,11 @@
 This page shows an example loadParameter.m file. This file contains all of the parameter that can be set and if done so running the pipeline (runPipeline.sh) without any command line options set will pull parameters from this file. 
 
 ```
-params.INPUT_FILE_PATH = '/mp/nas0/ExSeq/Experiments_July2019/CA1-20190714/F077/0_raw';
-
+% This is the base name of the file and will have the round number and channel number appended to it
 params.FILE_BASENAME = 'exseqca1rep1-F077';
 
-% Data loading a storage parameteres
+% Data loading and storage parameters; where the given folders are on disk
+params.INPUT_FILE_PATH = '/mp/nas1/fixstars/kajita/ExSeqProcessing-merge/0_raw';
 params.deconvolutionImagesDir = '/mp/nas1/fixstars/kajita/ExSeqProcessing-merge/1_deconvolution';
 params.colorCorrectionImagesDir = '/mp/nas1/fixstars/kajita/ExSeqProcessing-merge/2_color-correction';
 params.normalizedImagesDir = '/mp/nas1/fixstars/kajita/ExSeqProcessing-merge/3_normalization';
@@ -27,6 +27,8 @@ params.REFERENCE_ROUND_PUNCTA = 1;
 params.NUM_ROUNDS = 5;
 params.NUM_CHANNELS = 4;
 
+% It is also possible to set a morphology round to a dataset
+% This round and extra will be used to improve the results up to the registration stage but puncta extraction and on will not be run on this round
 params.MORPHOLOGY_ROUND = 5;
 params.MORPHOLOGY_CHAN_STR = 'ch05';
 
@@ -35,15 +37,17 @@ params.MORPHOLOGY_CHAN_STR = 'ch05';
 params.BEAD_ZSTART = 1; %goes to :end
 params.COLOR_OFFSETS3D = [20,20,20];
 
-
+% Thresholds to use for initial filtering of the puncta during puncta extraction
 params.PUNCTA_SIZE_THRESHOLD = 30;
 params.PUNCTA_SIZE_MAX = 2000;
 params.PUNCTA_SIZE = 10; %Defines the cubic region around each puncta
+
+% How the channels are named
 params.CHAN_STRS = {'ch00','ch01','ch02','ch03'};
 params.SHIFT_CHAN_STRS = {'ch00','ch01SHIFT','ch02SHIFT','ch03SHIFT'};
 
-%Base calling parameters
-%base calling parameters
+% Base calling parameters
+% Ground truth dictionary to be used for base calling stored in analysis-target
 % So far have used one of: 'groundtruth_dictionary_splintr20180621.mat', 'groundtruth_dictionary_CZI20190817.mat'
 params.GROUND_TRUTH_DICT = 'groundtruth_dictionary_splintr20180621.mat';
 
@@ -62,13 +66,13 @@ params.MAXNUM_MISSINGROUND=1;
 %use GPU CUDA or CPU
 params.USE_GPU_CUDA = false;
 
-%intermediate image format
+%intermediate image format stages will save results in this format
 params.IMAGE_EXT = 'h5';
 
 %input image format
 params.INPUT_IMAGE_EXT = 'tif';
 
-%Use intermediate tmp files in color-correction and normalization
+%Use intermediate tmp files in color-correction and normalization stored here
 params.tempDir = '/mp/nvmeof0/tmp';
 
 % Define parameters for registration, titled regparams for clarity
@@ -141,7 +145,9 @@ sift_params.x_substream_stride = 256;
 sift_params.y_substream_stride = 256;
 
 
-%batch_processing parameters
+% Batch_processing parameters
+% These parameters control to what degree of parallelization will be used
+% except for the parameters ending in _THREADS all of these will be automatically set by the pipeline
 params.WAIT_SEC = 10;
 
 params.USABLE_MEM_RATE = 0.9;
