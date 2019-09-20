@@ -8,34 +8,44 @@ import os
 if __name__ == '__main__':
     
     if len(sys.argv) != 5:
-        print("Error expecting starting_fov num_fovs base_dir base_filename as parameters")
+        print(                 \
+         "Error expecting: " + \
+         "starting_fov "     + \
+         "num_fovs "         + \
+         "base_dir "         + \
+         "base_filename "    + \
+         "as parameters"       \
+        )
         exit(1)
-    # read command line parameters converiting to int where necessary and converting relative paths
+    # read command line parameters converting where necessary
     starting_fov  =             int(sys.argv[1])
     num_fovs      =             int(sys.argv[2])
     base_dir      = os.path.abspath(sys.argv[3])
     base_filename =                 sys.argv[4]
     # Loop over the specified FOVs
     for fov in range(starting_fov,starting_fov+num_fovs):
-        fov_name = f"F{fov:03d}" # Create FOV string for directory and base name e.g i fov=1 then fov_name = "F001"
-
-        # parent directory of a particular FOV containing the ExSeq directories 
+        # Create FOV string for directory and base name
+        # e.g i fov=1 then fov_name = "F001"
+        fov_name = f"F{fov:03d}"
+        # parent directory of FOV containing the ExSeq directories 
         # (1_deconvolution, 2_color-correction, ...)
         output_dir = os.path.join(base_dir  , fov_name) 
         input_dir  = os.path.join(output_dir, "0_raw")
         log_dir    = os.path.join(output_dir, "logs")
         report_dir = os.path.join(log_dir   , "imgs")
 
-        # In this case want to store and create a log and reporting directory
-        # per FOV but it is fine if they already exist
+        # In this case want to store and create a log and
+        # reporting directory per FOV but it is fine
+        # if they already exist
         os.makedirs(log_dir   , exist_ok=True)
         os.makedirs(report_dir, exist_ok=True)
 
         final_base = base_filename + "-" + fov_name
 
-        # Create the exact string would run on command line specifying the appropriate folders
-        # and importantly forcing yes to all interactive prompts
-        commandStr = "./runPipeline.sh "  + \
+        # Create the exact string would run on command line
+        # specifying the appropriate folders and importantly 
+        # forcing yes to all interactive prompts
+        commandStr = "./runPipeline.sh " + \
                      " -I " + input_dir  + \
                      " -O " + output_dir + \
                      " -b " + final_base + \
@@ -43,7 +53,11 @@ if __name__ == '__main__':
                      " -i " + report_dir + \
                      " -y"
 
-        # Run the pipeline waiting for return and piping output through
+        # Run the pipeline waiting for return
+        # and piping output through
         print("=========== Processing " + fov_name + " ===========")
-        subprocess.run(commandStr, shell=True, check=True, stderr=sys.stderr, stdout=sys.stdout)
+        subprocess.run(                        \
+          commandStr, shell=True, check=True,  \
+          stderr=sys.stderr, stdout=sys.stdout \
+        )
 ```
