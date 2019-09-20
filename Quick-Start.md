@@ -18,7 +18,7 @@ For a full list of command line options use the -h help option or refer to [opti
 
 For example, we have a directory of input images as follows which are either direct from microscope or have been run through a deconvolution application. 
 
-/mp/nas1/share/ExSEQ/ExSeqSlice/input
+`/mp/nas1/share/ExSEQ/ExSeqSlice/input`
 
 We can either set this (or any other options shown) in a loadParameters.m file in the same directory but in this case we will specify input directory with a command line option.
 
