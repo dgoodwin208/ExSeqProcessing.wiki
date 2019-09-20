@@ -1,1 +1,4 @@
-Where to find error logs, how to rerun a stage etc.
+Here are some tips for resolving any errors encountered:
+1. If a pipeline stage failed with an out of memory error try reducing the parallelization option in loadParameters.m . In the worst case can run in a single thread (requiring the least amount of memory) by setting _WORKERS and _THREADS parameters to 1 for the failed stage. 
+2. In the log directory (set in loadParameters.m) there will be log files for each stage with a name like: matlab-nameOfStage.log . Some stages will have a number before the file extension designating a round number for a particular stage. These log files contain the output directly form MATLAB and can see exactly what line of code generated an error.
+3. In some cases, re-running the stage is sufficient to get past errors. It is possible to use the -e option of runPipeline.sh to run just a single or set of stages or -s to skip stages up to the problem stage. It is important to note that the pipeline checks for output files existing before running so to force a stage to re-run delete the associated output files of the target stage.
