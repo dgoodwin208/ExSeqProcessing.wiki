@@ -2,7 +2,7 @@ This page shows minimal examples of running the ExSeq pipeline. For more informa
 
 Minimal Usage: `./runPipeline.sh`
 
-will run the pipeline pulling parameters from a loadParameters.m file in the same directory (repository contains a template for full description see the [Parameters section](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters).
+This will run the pipeline pulling parameters (input directories, number of rounds etc.) from a loadParameters.m file in the same directory. The repository contains a template for full description see the [Parameters section](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters).
 
 Usage specifying command line parameters that should be set if not in loadParameters.m or not using that file:
 `./runPipeline [OPTIONS]` 
@@ -16,14 +16,14 @@ The other options should be:
 * `-L` log directory 
 optionally `-s` to skip stages or `-e` to run only specific stages. Either option can have a comma separated list of one or more of the following: setup-cluster, color-correction, normalization, registration, puncta-extraction, base-calling.
 
-For a full list of command line options use the -h help option or refer to [options section](https://github.com/dgoodwin208/ExSeqProcessing/wiki/runPipeline-Options).
+For a full list of command line options use the -h help option or refer to the [options section](https://github.com/dgoodwin208/ExSeqProcessing/wiki/runPipeline-Options).
 
 
-For example, we have a directory of input images as follows which are either direct from microscope or have been run through a deconvolution application. 
+For example, we have a directory of input images, which are either direct from microscope or have been run through a deconvolution application, as follows. 
 
 `/mp/nas1/share/ExSEQ/ExSeqSlice/input`
 
-We can either set this (or any other options shown) in a loadParameters.m file in the same directory but in this case we will specify input directory with a command line option.
+We can either set this (or any other options shown) in a loadParameters.m file in the same directory but in this case we will specify this input directory with a command line option.
 
 ex 1)
 
