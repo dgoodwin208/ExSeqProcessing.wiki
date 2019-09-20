@@ -1,7 +1,7 @@
 This page shows minimal examples of running the ExSeq pipeline. For more information refer to the other wiki sections.
 
 Minimal Usage: `./runPipeline.sh`
-will run the pipeline pulling parameters from a loadParameters.m file in the same directory (repository contains a template for full description see the [Parameters](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters) section.
+will run the pipeline pulling parameters from a loadParameters.m file in the same directory (repository contains a template for full description see the [Parameters section](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters).
 
 Usage specifying command line parameters that should be set if not in loadParameters.m or not using that file:
 `./runPipeline [OPTIONS]` 
@@ -11,7 +11,9 @@ either `-N` number of rounds or '--auto-config' to calculate from files.
 `-I` input image directory
 `-O` output directory
 `-L` log directory 
-optionally `-s` to skip stages or `-e` to run only specific stages. Either option can have a comma separated list of setup-cluster,color-correction,normalization,registration,puncta-extraction,base-calling.
+optionally `-s` to skip stages or `-e` to run only specific stages. Either option can have a comma separated list of one or more of the following: setup-cluster, color-correction, normalization, registration, puncta-extraction, base-calling.
+
+For a full list of command line options use the -h help option or refer to [options section](https://github.com/dgoodwin208/ExSeqProcessing/wiki/runPipeline-Options).
 
 
 For example, we have a directory of input images as follows which are either direct from microscope or have been run through a deconvolution application. 
