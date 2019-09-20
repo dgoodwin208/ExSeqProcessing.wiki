@@ -1,7 +1,7 @@
 This page shows minimal examples of running the ExSeq pipeline. For more information refer to the other wiki sections.
 
 Minimal Usage: `./runPipeline.sh`
-will run the pipeline pulling parameters from a loadParameters.m file in the same directory (repository contains a template for full description see the [Parameters](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters section).
+will run the pipeline pulling parameters from a loadParameters.m file in the same directory (repository contains a template for full description see the [Parameters](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters) section.
 
 Usage specifying command line parameters that should be set if not in loadParameters.m or not using that file:
 `./runPipeline [OPTIONS]` 
