@@ -1,4 +1,4 @@
-The runPipeline.sh script can also be wrapped by another driver script to allow for batching multiple datasets or different fields of view (FOV) to run consecutively. In this example there are multiple FOVs to be processed and want to be able to run the pipeline multiple times without user interaction. The FOVs are stored in separate folders each containing the sub directories described on the [Image Data Preparation](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Input-Data-Preparation) page. These folders have a capital F followed by 3 digits representing the FOV number; this number is also appended to the base file name of the input files. The following shows an example python script that reads a starting FOV, the number of FOVs to be processed, a base file name, and finally the parent directory. The main functionality of this script is formatting input parameters to be used by the run pipeline script.
+The runPipeline.sh script can also be wrapped by another driver script to allow for batching multiple datasets or different fields of view (FOVs) to run consecutively. In this example there are multiple FOVs to be processed and want to be able to run the pipeline multiple times without user interaction. The FOVs are stored in separate folders each containing the sub directories described on the [Image Data Preparation](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Input-Data-Preparation) page. These folders have a capital F followed by 3 digits representing the FOV number; this number is also appended to the base filename of the input files. The following shows an example Python script that reads a starting FOV, the number of FOVs to be processed, a base file name, and finally the parent directory. The main functionality of this script is formatting input parameters to be used by the run pipeline script.
 ```python
 #!/usr/bin/env python
 import sys
@@ -61,3 +61,5 @@ if __name__ == '__main__':
           stderr=sys.stderr, stdout=sys.stdout \
         )
 ```
+Scripts like this would change depending on the format chosen for the target database. In our case, the naming scheme of the FOVs is used across multiple datasets allowing the script to be reused. Placing the above in a wrapper.py script it could be used like:
+`./wrapper 0 100 /path/to/dataset/ baseNameOfDataSet`
