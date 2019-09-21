@@ -62,4 +62,5 @@ if __name__ == '__main__':
         )
 ```
 Scripts like this would change depending on the format chosen for the target database. In our case, the naming scheme of the FOVs is used across multiple datasets allowing the script to be reused. Placing the above in a wrapper.py script it could be used like:
+
 `./wrapper 0 100 /path/to/dataset/ baseNameOfDataSet`
