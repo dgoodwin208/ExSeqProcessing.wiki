@@ -7,7 +7,7 @@
 ### Stages
 * [1 Setup Cluster](https://github.com/dgoodwin208/ExSeqProcessing/wiki/1-Setup-Cluster)
 * [2 Color Correction](https://github.com/dgoodwin208/ExSeqProcessing/wiki/2-Color-Correction)
-* [3 Normalisation](https://github.com/dgoodwin208/ExSeqProcessing/wiki/3-Normalization)
+* [3 Normalization](https://github.com/dgoodwin208/ExSeqProcessing/wiki/3-Normalization)
 * [4 Registration](https://github.com/dgoodwin208/ExSeqProcessing/wiki/4-Registration)
 * [5 Puncta Extraction](https://github.com/dgoodwin208/ExSeqProcessing/wiki/5-Puncta-Extraction)
 * [6 Base Calling](https://github.com/dgoodwin208/ExSeqProcessing/wiki/6-Base-Calling)
