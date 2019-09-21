@@ -1,4 +1,4 @@
-The ExSequence pipeline expects a particular directory structure which by default consists of the following folders: 
+The ExSequence pipeline uses a particular directory structure which by default consists of the following folders: 
 * 0_raw
 * 1_deconvolution
 * 2_color-correction
@@ -7,6 +7,6 @@ The ExSequence pipeline expects a particular directory structure which by defaul
 * 5_puncta-extraction
 * 6_base-calling
 
-There is a folder per stage where the outputs of the stage are stored. It is important to note that performing deconvolution on input images is optional and not done by ExSequence. In our experiments deconvolution did not improve results of the pipeline but results may vary by dataset. In addition to the folders for the stages, there are folders for storing logs and analysis images. All of these folders can be set by parameters in a loadParameters.m file stored in the ExSeq directory. If the default listed directories are used, only the input directory needs to be provided to the runPipeline.sh script. 
+There is a folder per stage where the outputs of the stage are stored. It is important to note that performing deconvolution on input images is optional and not done by ExSequence. In our experiments, deconvolution did not improve results of the pipeline but results may vary by dataset. In addition to the folders for the stages, there are folders for storing logs and analysis images. All of these folders can be set by parameters in a loadParameters.m file stored in the ExSeq directory. 
 
-Apart from the directory structure, the input filename names must have the format: basename_roundXXX_chYY.ext . That is a base filename followed by a underscore and round with a 3 digit number with leading zeroes (i.e the round 1 would have basename_round001 and round ten will have basename_round010), followed by another underscore and the channel string, and finally the file extension. As with other aspects of ExSeq, the exact base name and channel strings can be customised in the loadParameters.m file. By default the channel strings are as listed with ch and 2 digits with leading zeroes. Finally the input file extension can either be h5 or tiff. 
+Apart from the directory structure, the input filename names must have the format: basename_roundXXX_chYY.ext . That is a base filename followed by a underscore and round with a 3 digit number with leading zeroes (i.e round 1 would have basename_round001 and round ten will have basename_round010), followed by another underscore and the channel string, and finally the file extension. As with other aspects of ExSeq, the exact base name and channel strings can be customised in the loadParameters.m file or via command line options to the runPipeline.sh script. By default, the channel strings are as listed with ch followed 2 digits with leading zeroes. Finally the input file extension can either be hdf5 or tiff. 
