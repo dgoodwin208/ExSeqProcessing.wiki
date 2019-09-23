@@ -1,1 +1,1 @@
-The setup cluster stage creates or loads a MATLAB cluster profile and sets the number of workers equal to the number of cores set in loadParameters.m file. This enables MATLAB parallel processing in later stages.
+The setup cluster stage creates or loads a MATLAB cluster profile and sets the number of workers equal to the number of cores set in `loadParameters.m` file. This enables MATLAB parallel processing in later stages.
