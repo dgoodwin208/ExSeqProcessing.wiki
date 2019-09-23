@@ -10,7 +10,6 @@ Usage specifying command line parameters that should be set if not in loadParame
 The other options should be:
 * `-N` number of rounds or '--auto-config' to calculate from files.
 * `-b` file basename
-* `-c` channel names; e.g. " 'ch01', 'ch02', 'ch03', 'ch04' "
 * `-I` input image directory
 * `-O` output directory
 * `-L` log directory 
@@ -27,12 +26,12 @@ We can either set this (or any other options shown) in a loadParameters.m file i
 
 ex 1)
 
-`$ ./runPipeline.sh -I /mp/nas1/share/ExSEQ/ExSeqSlice/input --auto-config -b sa0916slicedncv -c "'chan1','chan2','chan3','chan4'"`
+`$ ./runPipeline.sh -I /mp/nas1/share/ExSEQ/ExSeqSlice/input --auto-config -b sa0916slicedncv `
 
-We set automatically the number of rounds from files in deconvolution directory, set file basename (project name) to 'sa0916slicedncv', and set channel names to 'chan1','chan2','chan3','chan4', each of which has to be enclosed with single quotation mark.
+The number of rounds is set automatically from files in deconvolution directory, and sets the file basename (project name) to 'sa0916slicedncv' running all stages.
 
 ex 2)
 
-`$ ./runPipeline.sh -I /mp/nas1/share/ExSEQ/ExSeqSlice/input --auto-config auto -b sa0916slicedncv -c "'chan1','chan2','chan3','chan4'" -s setup-cluster,color-correction,normalization,registration,puncta-extraction`
+`$ ./runPipeline.sh -I /mp/nas1/share/ExSEQ/ExSeqSlice/input --auto-config auto -b sa0916slicedncv -s setup-cluster,color-correction,normalization,registration,puncta-extraction`
 
 In addition to ex 1) parameters, we set to skip stages of most of the stages only running the base calling stage (we could have alternatively used `-e base-calling`).
