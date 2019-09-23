@@ -33,6 +33,6 @@ We set automatically the number of rounds from files in deconvolution directory,
 
 ex 2)
 
-`$ ./runPipeline.sh -I /mp/nas1/share/ExSEQ/ExSeqSlice/input --auto-config auto -b sa0916slicedncv -c "'chan1','chan2','chan3','chan4'" -s 'setup-cluster,color-correction,normalization,registration,puncta-extraction'`
+`$ ./runPipeline.sh -I /mp/nas1/share/ExSEQ/ExSeqSlice/input --auto-config auto -b sa0916slicedncv -c "'chan1','chan2','chan3','chan4'" -s setup-cluster,color-correction,normalization,registration,puncta-extraction`
 
-In addition to ex 1) parameters, we set to skip stages of most of the stages only running the base calling stage (we could have alternatively use `-e base-calling`).
+In addition to ex 1) parameters, we set to skip stages of most of the stages only running the base calling stage (we could have alternatively used `-e base-calling`).
