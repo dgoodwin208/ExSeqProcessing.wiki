@@ -1,6 +1,6 @@
 The following are the list of command line options that can be passed to the `runPipeline.sh` script. Parameters not set via command line options will be read from a `loadParameters.m` file in the same directory. This list is also available via the `-h` option of `runPipeline.sh `. The possible options are:
 
-| Parameter&nbsp;&nbsp;&nbsp;| Description |
+| Parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Description |
 | :------------- | :-----|
 | `--configure`    | This allows for parameters to be set interactively either by a GUI or if there is not an available display, parameters will be set via a command line interface. This option requires python. A more detailed description is available in the below section.  |
 | `--auto-config`  | Attempts to automatically set the base name and number of rounds based on the files in the input path.
