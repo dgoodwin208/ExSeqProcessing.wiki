@@ -1,6 +1,6 @@
 The following are the list of command line options that can be passed to the `runPipeline.sh` script. Parameters not set via command line options will be read from a `loadParameters.m` file in the same directory. This list is also available via the `-h` option of `runPipeline.sh `. The possible options are:
 
-| Parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Description |
+| Parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Description |
 | :------------- | :-----|
 | `--configure`    | This allows for parameters to be set interactively either by a GUI or if there is not an available display, parameters will be set via a command line interface. This option requires python. A more detailed description is available in the below section.  |
 | `--auto-config`  | Attempts to automatically set the base name and number of rounds based on the files in the input path.
@@ -22,10 +22,12 @@ The following are the list of command line options that can be passed to the `ru
 `-h` | Print a help message showing a quick list of options and what they do.
 
 ## Configure
+[[images/6ConfigureGUI.png]]
 
-This section adds additional information about the command line questions offered by the `--configure` option. 
 
-The command line options are asked in order:
+This section adds additional information about the questions offered by the `--configure` option. If a display is available the GUI shown above will be used other wise command line questions will be asked. Either option will present the same questions.
+
+The options are asked in order:
 1. File path to directory containing input images  (same as `-I` option).
 2. Basename of the input files. (same as `-b option`).
 3. Channel names to use that; this must be a comma separated list of 4 strings (ExSequence only supports exactly 4 color channels) which are appended on to the basename. By default is `ch00,ch01,ch02,ch03` meaning the first round and channel file name is `basename_round001_ch00`.
