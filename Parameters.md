@@ -1,4 +1,11 @@
-This page shows an example `loadParameter.m` file. This file contains all of the parameters that can be set. Running the pipeline (`runPipeline.sh`) will use parameters in this file not set by any command line options. There is a simmilar copy of this file in the repository called `loadParameter.m.template` however below is not an extensive list of parameters available just the parameters which should be set for most experiments. The template file has a full list of possible parameters with annotations for what they do (parameters not listed affect the performance of specific stages and should not be set in most situations).
+This page shows an example parameters file trimmed down to show the most common parameters. The pipeline searches the ExSeqProcessing directory for a file called:
+
+* `loadParameters.m`
+
+Running the pipeline will use parameters in this file not set by any [command line options](https://github.com/dgoodwin208/ExSeqProcessing/wiki/runPipeline-Options). There is a template file in the repository which can be used as a baseline:
+* `loadParameter.m.template` 
+
+Below is not an extensive list of parameters available just the parameters which should be set for most experiments. The template file has a full list of possible parameters with comment annotations for what they do (parameters not listed affect the performance of specific stages and should not be set in most situations).
 
 ```
 % This is the base name of the file and will have information like the round number and channel number appended to it
