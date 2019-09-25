@@ -7,7 +7,7 @@ A ground truth dictionary varies depending on the type of cells expected to be s
 
  The `groundtruth_codes` are a barcode per cell type and can be used to identify the type of cell in the puncta list generated in the previous puncta extraction stage. The `gtlabel` has a matrix of string names for each type of cell matching a barcode to name. This stage filters the list of puncta using quantile normalization and checks if a given puncta is in each round or color channel. 
 
-This stage produces a `basename_results.mat` containing matrices:
+This stage produces a `basename_results.mat` containing 2 variables:
 
 * `funnel_numbers` 
 * `transcript_objects` 
