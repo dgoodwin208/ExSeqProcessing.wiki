@@ -37,7 +37,7 @@ This section adds additional information about the questions offered by the `--c
 The options are asked in order:
 1. File path to directory containing input images  (same as `-I` option).
 2. Basename of the input files. (same as `-b option`).
-3. Channel names to use that; this must be a comma separated list of 4 strings (ExSequence only supports exactly 4 color channels) which are appended on to the basename. By default is `ch00,ch01,ch02,ch03` meaning the first round and channel file name is `basename_round001_ch00`.
+3. Channel names to use that; this must be a comma separated list of 4 strings (ExSequence only supports exactly 4 color channels) which are appended on to the basename. By default this is `ch00,ch01,ch02,ch03` meaning the first round and channel file name is `basename_round001_ch00`.
 4. Path to output directory containing the directories for each stage (same as `-O` option; see [Input Data Preparation](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Input-Data-Preparation)).
 5. File type to use for input and intermediate files options are 1 for `tiff` and 2 for `hdf5`.
 6. Path to temporary storage; store additional files for color correction and normalization here (same as `-T` option).
