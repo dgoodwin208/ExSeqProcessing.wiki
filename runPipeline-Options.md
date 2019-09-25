@@ -1,4 +1,11 @@
-The following are the list of command line options that can be passed to the `runPipeline.sh` script. Parameters not set via command line options will be read from a `loadParameters.m` file in the same directory. This list is also available via the `-h` option of `runPipeline.sh `. The possible options are:
+The following are the list of command line options that can be passed to the main pipeline script:
+* `runPipeline.sh`
+
+Parameters not set via command line options will be read from a [parameters file](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters) in the same directory. This list is also available via the help option of the script:
+
+* `-h`
+
+The possible options are:
 
 | Parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Description |
 | :------------- | :-----|
