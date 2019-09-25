@@ -4,7 +4,7 @@
 ### [Quick Start](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Quick-Start)
 ### [System Requirements](https://github.com/dgoodwin208/ExSeqProcessing/wiki/System-Requirements)
 ### [Input Data Preparation](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Input-Data-Preparation)
-### Stages
+### [Stages](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Stage-Overview)
 * [1 Setup Cluster](https://github.com/dgoodwin208/ExSeqProcessing/wiki/1-Setup-Cluster)
 * [2 Color Correction](https://github.com/dgoodwin208/ExSeqProcessing/wiki/2-Color-Correction)
 * [3 Normalization](https://github.com/dgoodwin208/ExSeqProcessing/wiki/3-Normalization)
