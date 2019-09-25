@@ -1,7 +1,7 @@
 The ExSequence pipeline consists of the following stages:
 
 | Stage | Description |
-|:------------------ | :-- |
+| :--- | :--- |
 |[1 Setup Cluster](https://github.com/dgoodwin208/ExSeqProcessing/wiki/1-Setup-Cluster)   | prepares for running MATLAB parallel processing.|
 |[2 Color Correction](https://github.com/dgoodwin208/ExSeqProcessing/wiki/2-Color-Correction) | does downsampling and tries to normalize across color channels. |
 |[3 Normalization](https://github.com/dgoodwin208/ExSeqProcessing/wiki/3-Normalization) | does some normalization within rounds. |
