@@ -9,7 +9,7 @@ This will run the pipeline pulling parameters (input directories, number of roun
 The repository contains a template with annotated parameters with the most important ones described in the [Parameters section](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters).
 
 Usage specifying command line parameters pulling unused parameters from the load parameters file.
-* `./runPipeline [OPTIONS]` 
+* `./runPipeline.sh [OPTIONS]` 
 
 The options which should be defined for most data sets are:
 * `-N` number of rounds or '--auto-config' to calculate from files.
