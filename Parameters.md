@@ -35,7 +35,8 @@ params.NUM_ROUNDS = 5;
 params.NUM_CHANNELS = 4;
 
 % It is possible to set a morphology round to a dataset
-% This round and extra channel will be used to improve the results up to the registration stage but puncta extraction and on will not be run on this round
+% This round and extra channel will be used to improve the results up to the registration stage
+% but puncta extraction and on will not be run on this round
 params.MORPHOLOGY_ROUND = 5;
 params.MORPHOLOGY_CHAN_STR = 'ch05';
 
@@ -48,21 +49,23 @@ params.SHIFT_CHAN_STRS = {'ch00','ch01SHIFT','ch02SHIFT','ch03SHIFT'};
 % Currently have: 'groundtruth_dictionary_splintr20180621.mat', 'groundtruth_dictionary_CZI20190817.mat'
 params.GROUND_TRUTH_DICT = 'groundtruth_dictionary_splintr20180621.mat';
 
-% Whether to use GPU CUDA acceleration or CPU
-params.USE_GPU_CUDA = false;
-
 % Intermediate image format; stages will save image results in this format
 params.IMAGE_EXT = 'h5';
 
 % Input image format
 params.INPUT_IMAGE_EXT = 'tif';
 
-% Use intermediate tmp files in color-correction and normalization stored here
+% Whether to use GPU CUDA acceleration or CPU; should also set tempDir when this is true
+params.USE_GPU_CUDA = false;
+
+% Use intermediate tmp files in color-correction and normalization stored here for GPU acceleration.
+% Should be on fast storage (like NVMe SSDs), if this directory is on HDD, GPU version can be slower than CPU version
 params.tempDir = '/mp/nvmeof0/tmp';
 
 % Batch_processing parameters
 % These parameters control to what degree of parallelization will be used
-% except for the parameters ending in _THREADS all of these will be automatically set by the pipeline (so by default they are commented out)
+% except for the parameters ending in _THREADS, all of these will be automatically
+% set by the pipeline (so by default they are commented out i.e the line starts with %)
 params.WAIT_SEC = 10;
 
 
