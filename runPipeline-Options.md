@@ -17,9 +17,9 @@ The possible options are:
 `-b` | The base filename of the input data.
 `-B` | Round number to use as the reference round for registration.
 `-i` | Reporting directory to store images in produced by some of the additional analysis scripts.
-`-T` | Temporary directory to store extra information needed by the color correction and normalization stages.
+`-T` | Temporary directory to store extra information needed by the color correction and normalization stages when using GPUs (see `-A`). Note this directory should be on NVMe SSDs to maximize performance gained by GPUs. 
 `-L` | Log directory which stores any logging information produced including Matlab logs.
-`-A` | Acceleration to use can be either `CPU` or `GPU_CUDA`.
+`-A` | Acceleration to use can be either `CPU` or `GPU_CUDA`. Using `GPU_CUDA`, `-T` should also be set.
 `-F` | File format intermediate images will be stored in can be either `tiff` or `hdf5`.
 `-J` | This option allows any parameter other parameter to be set in a comma separated list i.e.  `A=1,B=2,C=\'c\'`.
 `-P` | Profile performance during execution. This option requires more details and has a dedicated wiki page [here](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Performance-Profile).
