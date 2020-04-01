@@ -4,7 +4,9 @@ This page describes the software and hardware requirements for the computing sys
 To run ExSeq processing pipeline, the following OS and software are required:
 * __Linux__: A Linux OS is required. ExSeq assumes Linux paths and tools are available. Testing has been done on CentOS 7.
 * __Bash__: The main pipeline script which launches the other MATLAB scripts uses bash (`runPipeline.sh`).
-* __MATLAB__: Most of the functionality of ExSeq is contained in MATLAB scripts and is required.
+* __MATLAB__: Most of the functionality of ExSeq is contained in MATLAB scripts and is required. Additionally, ExSeq uses functions and filters from the following MATLAB toolboxes which are also required:
+    * [Bioinformatics Toolbox](https://www.mathworks.com/products/bioinfo.html)
+    * [Computer Vision Toolbox](https://www.mathworks.com/products/computer-vision.html)
 * (optional) __CUDA__: Allows for using NVIDIA GPUs to accelerate the pipeline. This is not required to run the pipeline, but, if available, it can be used to significantly reduce the time taken to run.
 * (optional) __Python__: Is used for setting parameters in a GUI or an interactive command line interface. It is also necessary for using a [performance profile option](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Performance-Profile) of the pipeline. Python major versions 2 and 3 are supported. The pipeline can run without Python if the performance profile option is not used. The parameters can also be set, without Python, by [pipeline script options](https://github.com/dgoodwin208/ExSeqProcessing/wiki/runPipeline-Options) or by setting them in a [parameters file](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters).
 * (optional) __Jupyter, numpy, pandas, matplotlib__: These are additional Python tools and libraries necessary for displaying the results of the [performance profile option](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Performance-Profile) but are not used elsewhere. 
