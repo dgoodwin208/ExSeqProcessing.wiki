@@ -13,6 +13,7 @@
 * [6 Base Calling](https://github.com/dgoodwin208/ExSeqProcessing/wiki/6-Base-Calling)
 ### [Parameters](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters)
 ### [runPipeline Options](https://github.com/dgoodwin208/ExSeqProcessing/wiki/runPipeline-Options)
+### [Example Dataset](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Example-Data-Set)
 ### Miscellaneous
 * [Performance Profile](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Performance-Profile)
 * [Example Batching](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Example-Batching)
