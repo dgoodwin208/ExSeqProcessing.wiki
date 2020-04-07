@@ -1,3 +1,8 @@
+<p align="center">
+[[images/LandingPage.png]]
+</p>
+
+
 Welcome to the ExSeqProcessing wiki!
 
 ExSeq requires input data file names to have a particular structure as described in [Input Data Preparation](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Input-Data-Preparation).
