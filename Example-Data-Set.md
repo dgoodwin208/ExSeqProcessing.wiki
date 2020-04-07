@@ -37,7 +37,9 @@ The data was compressed using the common utilities `tar` and `gzip`. To extract 
 
 The pipeline can be then be run from the  `ExSeqProcessing` folder by just specifying the data folder like so:
 
-`./runPipeline.sh -b exseqvc1rep1 -I /path/to/F037/0_raw/ -O /path/to/F037/ -L /path/to/F037/logs/ -i /path/to/F037/logs/imgs/` 
+```
+./runPipeline.sh  -I /mp/nas2/robert/F037/0_raw -O /mp/nas2/robert/F037 -b exseqvc1rep1-F037 -L /mp/nas2/robert/F037/logs -i /mp/nas2/robert/F037/logs/imgs` 
+```
 
 This will cause the pipeline to output a similar message to:
 
