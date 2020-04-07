@@ -2,7 +2,7 @@ This page shows an example run through of a data set presented in the correspond
 
 # 1 Getting the pipeline 
 
-First ensure your system meets the requirements to run the ExSeq pipeline [here](https://github.com/dgoodwin208/ExSeqProcessing/wiki/System-Requirements) . You can acquire the pipeline using `git` in a terminal by doing:
+First ensure your system meets the requirements to run the ExSeq pipeline [here](https://github.com/dgoodwin208/ExSeqProcessing/wiki/System-Requirements). Beyond these requirements, you will also need approximately 100GB of storage space; the data set archive is 11.4GB which, extracted uses 31GB and after running the pipeline it will grow to **TODO** GB. You can acquire the pipeline using `git` in a terminal by doing:
 
 `git clone https://github.com/dgoodwin208/ExSeqProcessing.git` 
 
@@ -14,24 +14,22 @@ Acquiring the in either manner code will create an `ExSeqProcessing` directory c
 
 ## Download
 
-The example data set is provided here **TODO ()[link]**. Alternatively a direct link is available at **TODO LINK**. This link can be used with command line utilities such as `wget` or `curl`
+The example data set is provided on Google Drive (here)[https://drive.google.com/uc?id=1-vnxKfEnQ-TeqQiaQFsWwWEEQsdS68Ky]. If you need to download this file via the command line it is easy to do so using the Python tool (gdown)[https://pypi.org/project/gdown/]. Assuming Python is available on your system you can run:
 
-For example:
 ```
-wget LINK
-curl LINK visualCortexFOV37.tar.gz
+pip install gdown
+gdown https://drive.google.com/uc?id=1-vnxKfEnQ-TeqQiaQFsWwWEEQsdS68Ky
 ```
+
+Additionally a pre-configured parameters file for this dataset is available here **TODO link**. Download this file and place it in the `ExSeqProcessing` folder created in the previous step. 
+
 ## Extraction
 
-The data was compressed using the common utilities `tar` and `gzip`. To extract do: `tar xvzf visualCortexFOV37.tar.gz`. This will create a `F037` directory containing images from the example field of  view. Also included in this directory is a parameter file pre-configured for this data set as well as some additional scripts specific to this data set for generating the above figure.
+The data was compressed using the common utilities `tar` and `gzip`. To extract do: `tar xvzf exampleDataSetVisualCortex.tar.gz`. This will create a `F037` directory containing images from the example field of  view. 
 
 # 3 Run the pipeline
 
-Before running the pipeline, it is necessary to copy the included `loadParameters.m` file to the `ExSeqProcessing` folder like so:
-
-`cp /path/to/F037/loadParameters.m /path/to/ExSeqProcessing/`
- 
-Then the pipeline can be then be run from the  `ExSeqProcessing` folder by just specifying the data folder like so:
+The pipeline can be then be run from the  `ExSeqProcessing` folder by just specifying the data folder like so:
 
 `./runPipeline.sh -I /path/to/F037/0_raw/ -O /path/to/F037/ -L /path/to/F037/logs/ -i /path/to/F037/logs/imgs/` 
 
@@ -99,8 +97,8 @@ This output shows the status as well as the time taken by each stage.  If the pi
 
 # 4 Figure Creation
 
-Also provided in the data archive are the scripts that were used to generate the figure shown above. To run them, first copy the provided `.m` and `.sh` files from the data directory into `ExSeqProcessing` and then run:
-`genFigureOnExampleDataSet.sh /path/to/exampleDataSet/`
+Additionally scripts that were used to generate the figure shown above specific to this dataset are available here **TODO Link**. To run them, first copy the provided `.m` and `.sh` into `ExSeqProcessing` and then run:
+`genFigureOnExampleDataSet.sh /path/to/F037/`
 
 This requires that the pipeline has already been run and all output files have been generated.  This will create 6 image files in the data set directory 5 for each gene in the output images as well as a maximum intensity projection of these. 
 
