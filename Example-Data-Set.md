@@ -1,4 +1,10 @@
-This page shows an example run through of a data set presented in the corresponding paper **TODO LINK**; this page provides the data and scripts necessary to produce the following image. **TODO insert figure**. This data set is one field of view in a ninety nine field of view data set.
+This page shows an example run through of a data set presented in the corresponding paper **TODO LINK**; this page provides the data and scripts necessary to produce the following image. 
+
+<p align="center">
+[[images/ExampleDataSetResult.png]]
+</p>
+
+This data set is one field of view in a ninety nine field of view data set.
 
 # 1 Getting the pipeline 
 
