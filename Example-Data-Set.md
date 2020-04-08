@@ -8,7 +8,7 @@ This data set is one field of view in a ninety nine field of view data set.
 
 # 1 Getting the pipeline 
 
-First ensure your system meets the requirements to run the ExSeq pipeline [here](https://github.com/dgoodwin208/ExSeqProcessing/wiki/System-Requirements). Beyond these requirements, you will also need approximately 100GB of storage space; the data set archive is 11.4GB which, extracted uses 31GB and after running the pipeline it will grow to **TODO** GB. You can acquire the pipeline using `git` in a terminal by doing:
+First ensure your system meets the requirements to run the ExSeq pipeline [here](https://github.com/dgoodwin208/ExSeqProcessing/wiki/System-Requirements). Beyond these requirements, you will also need approximately 200GB of storage space; the data set archive is 11.4GB which, extracted uses 31GB and, after running the pipeline, it will grow to 160GB. You can acquire the pipeline using `git` in a terminal by doing:
 
 `git clone https://github.com/dgoodwin208/ExSeqProcessing.git` 
 
