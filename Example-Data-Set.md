@@ -14,7 +14,7 @@ First ensure your system meets the requirements to run the ExSeq pipeline [here]
 
 Alternatively you can download a ZIP archive of the repository [here](https://github.com/dgoodwin208/ExSeqProcessing/archive/master.zip). If downloading via ZIP direct link it will need to be extracted with: `unzip master.zip`. 
 
-Acquiring the in either manner code will create an `ExSeqProcessing` directory containing the pipeline and associated scripts necessary to run it. 
+Acquiring the in either manner code will create an `ExSeqProcessing` directory containing the pipeline and associated scripts necessary to run it. **TODO palnning on merging to master need to remove this after** Currently, the latest code is in the `fixstars-dev` branch. To get this branch `cd` into the `ExSeqProcessing` directory and run `git checkout fixstars-dev`.
 
 # 2 Acquiring the Data Set
 
