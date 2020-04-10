@@ -27,8 +27,6 @@ pip install gdown
 gdown https://drive.google.com/uc?id=1-vnxKfEnQ-TeqQiaQFsWwWEEQsdS68Ky
 ```
 
-Additionally a pre-configured parameters file for this dataset is available here **TODO link**. Download this file and place it in the `ExSeqProcessing` folder created in the previous step. 
-
 ## Extraction
 
 The data was compressed using the common utilities `tar` and `gzip`. To extract do: `tar xvzf exampleDataSetVisualCortex.tar.gz`. This will create a `F037` directory containing images from the example field of  view. 
