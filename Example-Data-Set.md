@@ -35,12 +35,13 @@ The data was compressed using the common utilities `tar` and `gzip`. To extract 
 
 # 3 Run the pipeline
 
-The pipeline can be then be run from the  `ExSeqProcessing` folder by just specifying the data folder like so:
+The pipeline can be then be run from the  `ExSeqProcessing` folder. Parameters to the pipeline are loaded from a [parameters](https://github.com/dgoodwin208/ExSeqProcessing/wiki/Parameters) file in the directory. Provided in the repository is a template parameters file `loadParameters.m.template` with parameters pre-configured for this data set. First copy the template file to be the one used by the pipeline like so: `cp loadParameters.m.template loadParameters.m`. This file has everything set except the the path to the data set specific to your system so the pipeline must be run with extra parameters like so: 
 
 ```
 ./runPipeline.sh  -I /mp/nas2/robert/F037/0_raw -O /mp/nas2/robert/F037 -b exseqvc1rep1-F037 -L /mp/nas2/robert/F037/logs -i /mp/nas2/robert/F037/logs/imgs` 
 ```
-
+Replace the path `/mp/nas2/robert/` above with the location of the folder containing the extracted data set `F037`.
+ 
 This will cause the pipeline to output a similar message to:
 
 ```
