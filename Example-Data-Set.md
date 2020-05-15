@@ -1,4 +1,4 @@
-This page shows an example run through of a data set presented in the corresponding paper **TODO LINK**; this page provides the data and scripts necessary to produce the following image. 
+This page shows an example run through of a data set presented in the [Alon et al 2020](https://www.biorxiv.org/content/10.1101/2020.05.13.094268v1) ; this page provides the data and scripts necessary to produce the following image. 
 
 <p align="center">
 [[images/ExampleDataSetResult.png]]
