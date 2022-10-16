@@ -104,8 +104,6 @@ This output shows the status as well as the time taken by each stage.  If the pi
 
 # 4 Figure Creation
 
-Additionally scripts that were used to generate the figure shown above specific to this dataset are available here **TODO Link**. To run them, first copy the provided `.m` and `.sh` into `ExSeqProcessing` and then run:
-`genFigureOnExampleDataSet.sh /path/to/F037/`
+An example script that were used to generate the image of multiple genes shown are available [here](https://github.com/dgoodwin208/ExSeqProcessing/blob/master/tutorial/ExSeqProcessing_vizsample.m). 
 
-This requires that the pipeline has already been run and all output files have been generated.  This will create 6 image files in the data set directory 5 for each gene in the output images as well as a maximum intensity projection of these. 
-
+This requires that the pipeline has already been run and all output files have been generated.  This will create a max intensity image (Z-projection), and these files can be loaded into FIJI or other image tools to create multi-color figures.
