@@ -20,7 +20,7 @@ Acquiring the in either manner code will create an `ExSeqProcessing` directory c
 
 ## Download
 
-The example data set is provided on Google Drive [here](https://drive.google.com/uc?id=1-vnxKfEnQ-TeqQiaQFsWwWEEQsdS68Ky). If you need to download this file via the command line it is easy to do so using the Python tool [gdown](https://pypi.org/project/gdown/). Assuming Python is available on your system you can run:
+The example data set is provided on Google Drive [here](https://drive.google.com/file/d/1l-e1bRLA508oh4PRafasawgiH9j1q1K_/view?usp=sharing). If you need to download this file via the command line it is easy to do so using the Python tool [gdown](https://pypi.org/project/gdown/). Assuming Python is available on your system you can run:
 
 ```
 pip install gdown
