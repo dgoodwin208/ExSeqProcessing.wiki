@@ -24,7 +24,7 @@ The example data set is provided on Google Drive [here](https://drive.google.com
 
 ```
 pip install gdown
-gdown https://drive.google.com/uc?id=1-vnxKfEnQ-TeqQiaQFsWwWEEQsdS68Ky
+gdown https://drive.google.com/uc?id=1l-e1bRLA508oh4PRafasawgiH9j1q1K_
 ```
 
 ## Extraction
